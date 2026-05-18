@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "studio",
+      "runtimeExecutable": "bun",
+      "runtimeArgs": ["--bun", "next", "dev"],
+      "cwd": "apps/studio",
+      "port": 3100
+    },
+    {
+      "name": "example",
+      "runtimeExecutable": "/Users/chanwit_y/Desktop/Projects/gummy-ui/node_modules/.bin/vite",
+      "runtimeArgs": ["--port", "3200", "--host"],
+      "cwd": "apps/example",
+      "port": 3200
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Environment (keep tracked templates with other names)
+.env
+.env.*
+!.env.example
+
+# Logs & debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Next.js / React build output
+.next/
+out/
+dist/
+build/
+
+# Vite cache
+.vite/
+
+# Tauri / Rust
+target/
+
+# Test & tooling
+coverage/
+.turbo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
